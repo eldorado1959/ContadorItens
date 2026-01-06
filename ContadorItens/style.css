@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f4f4f4;
+  }
+  
+  video {
+    width: 300px;
+    border: 2px solid #333;
+    border-radius: 8px;
+  }
+  
+  canvas {
+    display: none;
+  }
+  
+  button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+  }
+  

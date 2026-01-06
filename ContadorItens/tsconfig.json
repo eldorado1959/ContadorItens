@@ -1,0 +1,18 @@
+{
+    "compilerOptions": {
+      "target": "ES2020",
+      "module": "ESNext",
+      "lib": ["DOM", "ES2020"],
+  
+      "strict": true,
+      "skipLibCheck": true,
+      "types": [],
+  
+      "moduleResolution": "bundler",
+  
+      "outDir": "dist"
+    },
+    "include": ["script.ts"],
+    "exclude": ["node_modules", "dist"]
+  }
+  
